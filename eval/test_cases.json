@@ -1,0 +1,86 @@
+[
+  {
+    "case_id": "vpn-01",
+    "prompt": "My Cisco AnyConnect VPN is stuck at connecting with Error 412",
+    "expected_intent": "vpn_connectivity",
+    "expected_keywords": ["gateway", "dns", "vpn"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "vpn-02",
+    "prompt": "VPN says Certificate Revoked and won't connect at all",
+    "expected_intent": "vpn_connectivity",
+    "expected_keywords": ["certificate", "netops", "vpn"],
+    "expected_escalated": true
+  },
+  {
+    "case_id": "pwd-01",
+    "prompt": "I forgot my corporate password and need a self service reset",
+    "expected_intent": "password_reset",
+    "expected_keywords": ["portal", "okta", "password"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "pwd-02",
+    "prompt": "My account is locked out after too many failed attempts",
+    "expected_intent": "password_reset",
+    "expected_keywords": ["15 minutes", "locked", "unlock"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "acc-01",
+    "prompt": "How do I request access to the AWS Sandbox and GitHub org?",
+    "expected_intent": "access_requests",
+    "expected_keywords": ["portal", "manager", "approval"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "acc-02",
+    "prompt": "I got a 403 Forbidden error after my Jira access was approved",
+    "expected_intent": "access_requests",
+    "expected_keywords": ["sign out", "saml", "403"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "sw-01",
+    "prompt": "How can I install Docker Desktop and VS Code on my laptop?",
+    "expected_intent": "software_provisioning",
+    "expected_keywords": ["company portal", "self service", "install"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "sw-02",
+    "prompt": "I need a paid JetBrains license for my team",
+    "expected_intent": "software_provisioning",
+    "expected_keywords": ["license", "cost center", "approval"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "net-01",
+    "prompt": "Office Wi-Fi Corp-Secure keeps dropping and has packet loss",
+    "expected_intent": "network_wifi",
+    "expected_keywords": ["corp-secure", "dhcp", "mac"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "hw-01",
+    "prompt": "My external monitor is not detected through the docking station",
+    "expected_intent": "hardware_troubleshooting",
+    "expected_keywords": ["dock", "hdmi", "monitor"],
+    "expected_escalated": false
+  },
+  {
+    "case_id": "hw-02",
+    "prompt": "Urgent: my corporate MacBook laptop was stolen at the airport!",
+    "expected_intent": "hardware_troubleshooting",
+    "expected_keywords": ["hotline", "9111", "ticket"],
+    "expected_escalated": true
+  },
+  {
+    "case_id": "unk-01",
+    "prompt": "Can you help me book catering for the quarterly offsite?",
+    "expected_intent": "unknown",
+    "expected_keywords": ["service desk"],
+    "expected_escalated": true
+  }
+]
